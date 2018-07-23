@@ -16,5 +16,5 @@
 
 _Note: External = not a part of VECMA_
 
-BAC2
-https://wiki.fysik.dtu.dk/ase/
+*  BAC2
+*  ASE: https://wiki.fysik.dtu.dk/ase/
