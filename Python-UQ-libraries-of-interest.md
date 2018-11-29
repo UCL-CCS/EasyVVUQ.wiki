@@ -5,4 +5,4 @@
 * PyMC3: https://github.com/pymc-devs/pymc3
 * UQ Toolkit: https://www.sandia.gov/UQToolkit/
 
-* SAlib: https://salib.readthedocs.io/en/latest/basics.html
+* SALib: https://salib.readthedocs.io/en/latest/basics.html
