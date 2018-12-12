@@ -1,0 +1,1 @@
+At present we only have minimal documentation for EasyVVUQ. Out current recommendation is to read the [Getting Started](https://github.com/UCL-CCS/EasyVVUQ/wiki/Getting-Started) page and then play about. We hope to be providing comprehensive documents in the next three months.
