@@ -15,6 +15,12 @@ python setup.py install --user
 
 ## A simple example
 
+This example is fairly daft (the `gauss.py` program simply samples values from a Gaussian distribution with mean and standard deviation set in the input file). However, it illustrates all of the steps in an EasyVVUQ workflow. The files needed to run the example are [here](https://drive.google.com/file/d/1mSx8YWHjgrmpNbtSsuvTn3EWKqT0dnat/view?usp=sharing).
+
+In a terminal unzip the file and change into the `easy-vvuq-getting-started` directory. The script below can them be run using:
+
+`python3 run-workflow.py`
+
 ```python
 import os
 import sys
