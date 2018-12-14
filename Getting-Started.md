@@ -5,12 +5,12 @@ Before we begin ensure you are using Python 3.6+.
 First, install the dependencies using `pip`:
 
 ```
-pip install -r requirements.txt --user
+pip3 install -r requirements.txt --user
 ```
 
 Then the library can be installed using:
 ```buildoutcfg
-python setup.py install --user
+python3 setup.py install --user
 ```
 
 ## A simple example
