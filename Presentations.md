@@ -1,1 +1,1 @@
-http://rpubs.com/dave_wright/easyvvuq-errorbars-for-everyone
+Tech Social (12th December 2018):  http://rpubs.com/dave_wright/easyvvuq-errorbars-for-everyone
